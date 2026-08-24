@@ -1,5 +1,7 @@
 import cv2
 
+import utils.transport
+import utils.session
 # Load the image
 img = cv2.imread('assignment-001-given.jpg')
 
